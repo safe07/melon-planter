@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "melonplanter",
+  "version": "${version}",
+  "name": "Melon Planter",
+  "description": "Press G to toggle. While on, plants melon seeds from your hand or hotbar onto empty farmland within reach.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.melonplanter.MelonPlanterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
