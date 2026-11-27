@@ -32,7 +32,7 @@ import java.util.Map;
 public class MelonPlanterClient implements ClientModInitializer {
 
     /** Ticks to wait between plantings (20 ticks = 1 second). Raise this if your server's anti-cheat complains. */
-    private static final int TICKS_BETWEEN_PLANTS = 4;
+    private static final int TICKS_BETWEEN_PLANTS = 2;
 
     /** How long to skip a block after trying it, so a rejected spot isn't spammed. */
     private static final int RETRY_COOLDOWN_TICKS = 40;
